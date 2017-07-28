@@ -1,17 +1,15 @@
 # Organisational details
 
 Location:
-< 
-RRZE
-Martenstr. 1
-91058 Erlangen
-Raum 2.049
+> RRZE
+> Martenstr. 1
+> 91058 Erlangen
+> Raum 2.049
 >
 Time:
-<
-Start: 20.7.2017 13:00 Uhr
-End: 21.7.2017 14:00 Uhr
->
+> Start: 20.7.2017 13:00 Uhr
+> End: 21.7.2017 14:00 Uhr
+
 
 # List of participants
 
