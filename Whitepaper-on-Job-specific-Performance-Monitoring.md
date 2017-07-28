@@ -5,6 +5,11 @@
 # Available solutions
 
 # Components
+## Data sources
+### Hardware PErformance Monitoring
+### Kernel file system
+### Other
+
 ## Node agents
 Responsible for triggering and collecting measured data.
 
