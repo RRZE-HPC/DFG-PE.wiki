@@ -11,13 +11,16 @@ Thomas Röhl vom RRZE hat über den LIKWID Monitoring Stack berichtet.
 # Session 1: Infrastructures and Analysis
 
 ## Big Data Meets HPC Log Analytics: Scalable Approach to Understanding Systems at Extreme Scale
-###Autoren
+### Autoren
+
 Park, Hukerikar, Adamsony und Engelmann vom ORNL, USA
 
 ### Zusammenfassung
+
 Datenanalyse-Framework auf Basis von Cassandra (NoSQL DB), Spark (Analyse) und einem eigenen Webfrontend (D3 + HTML5 canvas) zur Analyse von Log-Meldung des Systems und von Applikationen. Zur Analyse von Applikationen müssen diese die Daten in eine Log-Datei schreiben (namentlich erwähnt werden nur Abbrüche von Applikationen). Es geht nur nur bedingt um Performance-Daten sondern mehr um text-basierte Daten (Darstellung der interessantesten Wörter die in den Log-Daten auftauchen).
 
 ### Abstract
+
 Today’s  high-performance  computing  (HPC)  systems  are  heavily  instrumented,  generating  logs  containing  in-
 formation  about  abnormal  events,  such  as  critical  conditions,
 faults, errors and failures, system resource utilization, and about
@@ -43,13 +46,16 @@ glean insights from the log data about system behavior from the
 Titan  supercomputer  at  the  Oak  Ridge  National  Laboratory.
 
 ## Data Mining-based Analysis of HPC Center Operations
-###Autoren
+### Autoren
+
 Klinkenberg, Terboven, Lankes und Müller von der RWTH Aachen
 
 ### Zusammenfassung
+
 Dieses Paper zeigt eine Analyse um auf Basis von Systemtemperatur, Lüfterdrehzahlen, Energieverbrauch und Netzwerklast Systemfehler vorherzusagen. Die Architektur ist ein Zusammenspiel von OpenTSDM (Time-series DB) und Hadoop. Mehrere Zeitpunkte werden zu einem Frame zusammengefasst. Die Labels der Frames in den Testdaten werden aufgrund der Lock-Events im Batchsystem erzeugt. Für jeden Frame werden eine Vielzahl von Statistiken berechnet. Zur Analyse wurden mehrere Methoden in Betracht gezogen (Logistic Regression, Decision Tree, Random Forest, Support Vector Machine und Multilayer Perceptron). Auf den Testdaten konnte eine hohe Precision, Accuracy und Recall erreicht werden.
 
 ### Abstract
+
 Size and complexity of contemporary High Perfor-
 mance Computing (HPC) systems increases permanently. While
 the reliability of a single component and compute node is high,
@@ -77,13 +83,16 @@ classifier is able to locate potentially failing nodes with a 10-fold
 cross precision of 98 % and recall of 91 %
 
 ## Monitoring Infrastructure: The Challenges of Moving Beyond Petascale
-###Autoren
+### Autoren
+
 Bonnie, Illescas und Mason vom LANL, USA
 
 ### Zusammenfassung
+
 Das Paper beschreibt das Redesign eines Monitoring Systems um bereit für Exascale zu sein. Auf den Hosts wird des Systems wird LDMS verwendet, die Daten werden mittels Aggregatoren zu Collectoren geschickt. Diese Senden die Daten anschließend an RabbitMQ und einen persistenten Speicher. Als Frontend wird ZENOSS genutzt. Es wird überlegt ob für Exascale Maschinen ein zusätzlicher Daten-Analyse-Cluster notwendig wird.
 
 ### Abstract
+
 Scaling clusters is no longer the only struggle in
 moving towards exascale in HPC. While scaling components
 such as the network and file systems is a widely accepted
@@ -103,35 +112,40 @@ for Trinity, and ideas and concepts for moving towards exascale
 class monitoring.
 
 ## Holistic Measurement Driven System Assessment
-###Autoren
+### Autoren
+
 Jha, Brandt, Gentile, Kalbarczyk, Bauer, Enos, Showerman, Kaplan, Bode, Greiner, Bonnie, Mason, Iyer und Kramer von UIUC, SNL, NCSA, Cray, NERSC, LANL (alle USA)
 
 ### Zusammenfassung
 
+High-Level Vortrag wie man Monitoring verbessern kann
+
 ### Abstract
-In high-performance computing systems, applica-
-tion performance and throughput are dependent on a complex
+
+In high-performance computing systems, application performance and throughput are dependent on a complex
 interplay of hardware and software subsystems and variable
-workloads with competing resource demands. Data-driven in-
-sights into the potentially widespread scope and propagation
+workloads with competing resource demands. Data-driven insights into the potentially widespread scope and propagation
 of impact of events, such as faults and contention for shared
 resources, can be used to drive more effective use of resources, for
 improved root cause diagnosis, and for predicting performance
 impacts. We present work developing integrated capabilities for
 holistic monitoring and analysis to understand and characterize
-propagation of performance-degrading events. These characteri-
-zations can be used to determine and invoke mitigating responses
+propagation of performance-degrading events. These characterizations can be used to determine and invoke mitigating responses
 by system administrators, applications, and system software.
 
 # Session 2: Application-related
 
 ## Job Storage Performance Monitoring on Sonexion with Project Caribou
-###Autoren
+### Autoren
+
 Flaskerud und Schumann von der Firma Cray (USA)
 
 ### Zusammenfassung
 
+Beschreibung wie man Performance Daten der Lustre Backend Server job-spezifisch messen kann
+
 ### Abstract
+
 This    paper    discusses    the    motivation    and
 implementation  for  Cray’s  Project  Caribou.  Project  Caribou
 enables users to correlate HPC job performance with Lustre file
@@ -142,16 +156,15 @@ alerts  that  are  available,  as  well  as  data  retention  and  reduction
 challenges anticipated at scale.
 
 ## LIKWID Monitoring Stack: A flexible framework enabling job specific performance monitoring for the masses
-###Autoren
+### Autoren
+
 Röhl, Eitzinger, Hager und Wellein vom Regionalen Rechenzentrum Erlangen (RRZE)
 
 ### Zusammenfassung
 
 ### Abstract
-System  monitoring  is  an  established  tool  to  mea-
-sure the utilization and health of HPC systems. Usually system
-monitoring  infrastructures  make  no  connection  to  job  infor-
-mation  and  do  not  utilize  hardware  performance  monitoring
+System  monitoring  is  an  established  tool  to  measure the utilization and health of HPC systems. Usually system
+monitoring  infrastructures  make  no  connection  to  job  information  and  do  not  utilize  hardware  performance  monitoring
 (HPM)  data.  To  increase  the  efficient  use  of  HPC  systems
 automatic  and  continuous  performance  monitoring  of  jobs  is
 an  essential  component.  It  can  help  to  identify  pathological
@@ -161,17 +174,19 @@ applications  and  helps  to  build  a  statistical  foundation  about
 application  specific  system  usage.  The  LIKWID  monitoring
 stack  is  a  modular  framework  build  on  top  of  the  LIKWID
 tools  library.  It  aims  on  enabling  job  specific  performance
-monitoring  using  HPM  data,  system  metrics  and  application-
-level   data   for   small   to   medium   sized   commodity   clusters.
+monitoring  using  HPM  data,  system  metrics  and  application-level   data   for   small   to   medium   sized   commodity   clusters.
 Moreover,  it  is  designed  to  integrate  in  existing  monitoring
 infrastructures   to   speed   up   the   change   from   pure   system
 monitoring  to  job-aware  monitoring.
 
 ## lo2s – Multi-Core System and Application Performance Analysis for Linux
-###Autoren
+### Autoren
+
 Ilsche, Schoene, Bielert, Gocht und Hackenberg von der Technischen Universität Dresden
 
 ### Zusammenfassung
+
+Kernelmodul zum Messen von Hardware Perofrmance Countern auf Funktionsebene. Eng verknüpft mit Vampir und anderen Tools.
 
 ### Abstract
 In  this  paper  we  present lo2s –  a  lightweight
@@ -184,12 +199,15 @@ data,  i.e.,  perf  counters,  kernel  tracepoints,  model  specific  registers,
 visualization  is  enabled  by  compatibility  with  established  tools.
 
 ## YAViT (Yet Another Viz Tool): Raising the Level of Abstraction in End-User HPC Interactions
-###Autoren
+
+### Autoren
+
 Aaziz, Panthi und Cook von der New Mexico State University, USA
 
 ### Zusammenfassung
 
 ### Abstract
+
 Because  data  collection  in  HPC  systems  happens
 on  the  nodes  and  is  easily  related  to  the  job  running  on  the
 node, tools presenting the data and subsequent analyses to the
@@ -203,7 +221,9 @@ in,  which  is  their  applications.
 # Session 3: Networks + Panel
 
 ## PFAnalyzer: A Toolset for Analyzing Application-aware Dynamic Interconnects
-###Autoren
+
+### Autoren
+
 Takahashi, Date, Khureltulga, Kido und Shimojo vom Cybermedia Center, Osaka University, Japan
 
 ### Zusammenfassung
@@ -233,7 +253,9 @@ interconnects can reduce congestion and potentially improve the
 performance of applications.
 
 ## Understanding Performance Variability on the Aries Dragonfly Network
-###Autoren
+
+### Autoren
+
 Groves, Gu und Wright vom NERSC, USA
 
 ### Zusammenfassung
@@ -255,7 +277,8 @@ tool, explaining up to 70% of the performance variability for our
 experiments  on  a  large-scale  production  system.
 
 ## Measuring Minimum Switch Port Metric Retrieval Time and Impact for Multi-Layer Infiniband Fabrics
-###Autoren
+### Autoren
+
 Aguilar, Allan und Polevitzky vom SAIC, SNL, USA
 
 ### Zusammenfassung
@@ -270,4 +293,4 @@ tion  from  a  specific  switch  device  due  to  the  switch’s  processor
 response  delays  or  RDMA  contention  for  network  bandwidth.
 
 # Panel: Application Performance Insights from System + Application Level Monitoring
-Teilnehmer: Schumann, Rohl, Ilsche, Park
+Teilnehmer: Schumann, Röhl, Ilsche, Park
