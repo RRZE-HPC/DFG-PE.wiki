@@ -6,7 +6,7 @@ Im Zuge der IEEE Cluster 2017 Konferenz fand der HPCMASPA (Monitoring and Analys
 - Application-related
 - Networks + Panel
 
-Thomas Röhl vom RRZE hat über den LIKWID Monitoring Stack berichtet.
+Thomas Gruber (Röhl) vom RRZE hat über den LIKWID Monitoring Stack berichtet.
 
 # Session 1: Infrastructures and Analysis
 
