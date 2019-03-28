@@ -94,7 +94,7 @@ As there are so many IO and Network related additional metrics it could make sen
   * tags: host
   * fields: ib_read_bw, ib_write_bw, eth_read_bw, eth_write_bw
 
- * **fileIO**
+* **fileIO**
   * tags: host
   * fields: lustre_read_bw, lustre_write_bw, lustre_read_requests, lustre_write_requests, lustre_create, lustre_open, lustre_close, lustre_seek, lustre_fsync
 
