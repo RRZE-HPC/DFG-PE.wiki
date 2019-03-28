@@ -79,25 +79,25 @@ The following InfluxDB measurements are currently used in Dresden's ProPE-databa
   * fields: used, iowait (iowait is not a ProPE metric)
 
 * infiniband
-tags: hostname
-fields: bw
+  * tags: hostname
+  * fields: bw
 
 * likwid_cpu
-tags: hostname, cpu
-fields: cpi, flops_any
+  * tags: hostname, cpu
+  * fields: cpi, flops_any
 
 
 * likwid_socket
-tags: hostname, cpu
-fields: mem_bw, rapl_power
+  * tags: hostname, cpu
+  * fields: mem_bw, rapl_power
 
 * lustre[_scratch|highiops] (Dresden has two lustre file systems)
-tags: hostname
-fields: read_bw, write_bw, read_requests, write_requests, create, open, close, seek, fsync
+  * tags: hostname
+  * fields: read_bw, write_bw, read_requests, write_requests, create, open, close, seek, fsync
 
 * memory
-tags: hostname
-fields: used
+  * tags: hostname
+  * fields: used
 
 
 
