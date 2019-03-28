@@ -17,21 +17,21 @@ Below lists specify the name of the metric, what it means, the smallest granular
 
 ## Extended metrics
 
-* **flops_sp** - SP flop rate / cpu level
-* **flops_dp** - DP flop rate / cpu level
-* **eth_read_bw** - Ethernet read bandwidth / node level
-* **eth_write_bw** - Ethernet write bandwidth / node level
-* **lustre_read_bw** - Lustre read bandwidth / node level
-* **lustre_write_bw** - Lustre write bandwidth / node level
-* **lustre_read_req**- Lustre read requests  / node level
-* **lustre_write_req** - Lustre write requests / node level
-* **lustre_inodes** - Lustre inodes / node level
-* **lustre_accesses** - Lustre open close / node level
-* **lustre_fsync** - Lustre fsync / node level
-* **lustre_create** - Lustre create / node level
-* **ib_read_bw** - Infiniband, Omnipath read bandwidth / node level
-* **ib_write_bw** - Infiniband, Omnipath write bandwidth / node level
-* **ib_congestion** - Infiniband, Omnipath congestion / node level
+* **flops_sp** - SP flop rate / cpu level / HPM
+* **flops_dp** - DP flop rate / cpu level / HPM
+* **eth_read_bw** - Ethernet read bandwidth / node level / kernel fs
+* **eth_write_bw** - Ethernet write bandwidth / node level / kernel fs
+* **lustre_read_bw** - Lustre read bandwidth / node level / kernel fs
+* **lustre_write_bw** - Lustre write bandwidth / node level / kernel fs
+* **lustre_read_req**- Lustre read requests  / node level / kernel fs
+* **lustre_write_req** - Lustre write requests / node level / kernel fs
+* **lustre_inodes** - Lustre inodes / node level / kernel fs
+* **lustre_accesses** - Lustre open close / node level / kernel fs
+* **lustre_fsync** - Lustre fsync / node level / kernel fs
+* **lustre_create** - Lustre create / node level / kernel fs
+* **ib_read_bw** - Infiniband, Omnipath read bandwidth / node level / kernel fs
+* **ib_write_bw** - Infiniband, Omnipath write bandwidth / node level / kernel fs
+* **ib_congestion** - Infiniband, Omnipath congestion / node level / kernel fs
 
 
 
