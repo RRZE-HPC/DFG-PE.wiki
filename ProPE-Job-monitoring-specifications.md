@@ -72,7 +72,7 @@ Below lists specify the name of the metric, what it means, the smallest granular
 
 # InfluxDB schema
 
-InfluxDB uses its own nomenclature for the database schema. Still there are according structures in relational speak. In InfluxDB a database is structured into measurements, a measurements has tags (strings) and fields (numbers). A measurement in InfluxDB is similar to a table in SQL, where a tag is a column with an index optimized for queries and fields are regular columns without index.
+InfluxDB uses its own nomenclature for the database schema. Still there are according structures in relational database speak. In InfluxDB a database is structured into measurements, a measurements has tags (strings) and fields (numbers). A measurement in InfluxDB is similar to a table in SQL, where a tag is a column with an index optimized for queries and fields are regular columns without index.
 
 For a low overhead reporting and storage of metrics in InfluxDB it would make sense to put together metrics into one measurement. All fields in a measurement should have the same timestamp. For timestamp granularity s should be the right choice.
 
