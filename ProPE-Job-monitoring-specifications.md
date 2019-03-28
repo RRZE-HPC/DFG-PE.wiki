@@ -1,16 +1,19 @@
 # Performance Metrics
 
+In the ProPE project the focus is to include metrics which mainly quantify resource utilization.
+Below lists specify the name of the metric, what it means, the smallest granularity it is valid for and how these values can be acquired. If one uses `likwid-perfctr` for measuring HPM metrics all below metrics can be acquired using 2 performance  groups: `MEM_DP` and `FLOPS_SP`.
+
 ## Basic metrics
 
-* **cpu_load** - accumulated load / node level
-* **cpi** - avg cpi of active cores (cores executing instructions) / cpu level
-* **mem_used** - memory capacity used / node level
-* **mem_bw** - memory bandwidth / socket level
-* **flops_any** - total flop rate with DP flops scaled up / cpu level
-* **clock** - avg core frequency / cpu level
-* **rapl_power** - core power consumption / socket level
-* **lustre_bw** - total lustre fs bandwidth / node level 
-* **ib_bw** - total infiniband or omnipath bandwidth / node level
+* **cpu_load** - accumulated load / node level / kernel fs
+* **cpi** - avg cpi of active cores (cores executing instructions) / cpu level / HPM
+* **mem_used** - memory capacity used / node level / kernel fs
+* **mem_bw** - memory bandwidth / socket level / HPM
+* **flops_any** - total flop rate with DP flops scaled up / cpu level / HPM
+* **clock** - avg core frequency / cpu level / HPM
+* **rapl_power** - core power consumption / socket level / HPM
+* **lustre_bw** - total lustre fs bandwidth / node level / kernel fs
+* **ib_bw** - total infiniband or omnipath bandwidth / node level / kernel fs
 
 ## Extended metrics
 
