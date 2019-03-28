@@ -70,5 +70,36 @@ Below lists specify the name of the metric, what it means, the smallest granular
 * **ib_write_bw** - Infiniband, Omnipath write bandwidth / node level / kernel fs
 * **ib_congestion** - Infiniband, Omnipath congestion / node level / kernel fs
 
+# InfluxDB schema
+
+The following InfluxDB measurements are currently used in Dresden's ProPE-database:
+
+* cpu
+tags: hostname, cpu
+fields: used, iowait (iowait is not a ProPE metric)
+
+* infiniband
+tags: hostname
+fields: bw
+
+* likwid_cpu
+tags: hostname, cpu
+fields: cpi, flops_any
+
+
+* likwid_socket
+tags: hostname, cpu
+fields: mem_bw, rapl_power
+
+* lustre[_scratch|highiops] (Dresden has two lustre file systems)
+tags: hostname
+fields: read_bw, write_bw, read_requests, write_requests, create, open, close, seek, fsync
+
+* memory
+tags: hostname
+fields: used
+
+
+
 
 
