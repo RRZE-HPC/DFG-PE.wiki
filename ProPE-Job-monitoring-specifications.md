@@ -75,8 +75,8 @@ Below lists specify the name of the metric, what it means, the smallest granular
 The following InfluxDB measurements are currently used in Dresden's ProPE-database:
 
 * cpu
-tags: hostname, cpu
-fields: used, iowait (iowait is not a ProPE metric)
+  * tags: hostname, cpu
+  * fields: used, iowait (iowait is not a ProPE metric)
 
 * infiniband
 tags: hostname
