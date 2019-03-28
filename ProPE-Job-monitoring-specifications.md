@@ -29,7 +29,7 @@ Performance footprints in form of metric averages. Useful to analyse or sort job
 * **email** - string
 * **is active** - boolean, indicates if user is active or if this is an inactive account
 
-I currently removed additional fields as group and project as I believe that a performance project usually happens together with a user. But this could be discussed. In ClusterCockpit current handling would add a tag to the job with project:<project name> and thereby all jobs of a project could be grouped.
+I currently removed additional fields as group and project as I believe that a performance project usually happens together with a user. But this could be discussed. In ClusterCockpit current handling would add a tag to the job with `project:<project name>` and thereby all jobs of a project could be grouped.
 
 Optional:
 * **project**
