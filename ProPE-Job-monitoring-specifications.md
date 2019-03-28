@@ -14,7 +14,7 @@ Below are job related information as used by ClusterCockpit. I find it important
 * **node list** - array of node ids
 
 Optional:
-Performance footprints in form of metric averages. Useful to analyse or sort jobs according to HPM metrics. This can be freely configured in ClusterCockpit but one could also settle on a fixed set of metrics.
+Performance footprints in form of metric job averages. Useful to analyse or sort jobs according to HPM metrics. This can be freely configured in ClusterCockpit but one could also settle on a fixed set of metrics.
 
 * **mem_capacity_avg**
 * **flops_any_avg**
