@@ -72,6 +72,32 @@ Below lists specify the name of the metric, what it means, the smallest granular
 
 # InfluxDB schema
 
+InfluxDB uses its own nomenclature for the database schema. Still there are according structures in relational speak. In InfluxDB a database is structured into measurements, a measurements has tags (strings) and fields (numbers). A measurement in InfluxDB is similar to a table in SQL, where a tag is a column with an index optimized for queries and fields are regular columns without index.
+
+For a low overhead reporting and storage of metrics in InfluxDB it would make sense to put together metrics into one measurement. All fields in a measurement should have the same timestamp. For timestamp granularity s should be the right choice.
+
+One could for example use the smallest topological entity on the node level as measurements:
+
+* **cpu**
+  * tags: host, cpu
+  * fields: load, cpi, flops_any, clock
+* **socket**
+  * tags: host, socket
+  * fields: rapl_power, mem_bw
+* **node**
+  * tags: host
+  * fields: mem_used, lustre_bw, ib_bw
+
+As there are so many IO and Network related additional metrics it could make sense to create extra measurements for them:
+
+* **network**
+  * tags: host
+  * fields: ib_read_bw, ib_write_bw, eth_read_bw, eth_write_bw
+
+ * **fileIO**
+  * tags: host
+  * fields: lustre_read_bw, lustre_write_bw, lustre_read_requests, lustre_write_requests, lustre_create, lustre_open, lustre_close, lustre_seek, lustre_fsync
+
 The following InfluxDB measurements are currently used in Dresden's ProPE-database:
 
 * cpu
