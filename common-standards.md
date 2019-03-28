@@ -10,6 +10,8 @@ There is an onine version of the specification (still work in progress, so pleas
 
 To avoid data duplication, we can discuss the changes/improvements here and they will be reflected to the new version of the specification as soon as a consensus emerges.
 
+The metric and meta data specifications created within the ProPE project are documented [here](ProPE-Job-monitoring-specifications) and can serve as an additional base for discussion.
+
 ### Metric format
 
 In ProfiT-HPC we use the JSON format (as shown in the example above). Should it really become a bottleneck in the future, there is a plenty of options to explore - starting from a faster JSON parser, over using a Binary JSON format, or introducing an additional compression layer, to switching to some other serialization approach. If the serialization module is decoupled from the metric collection, the changes to the code should be minimal.
