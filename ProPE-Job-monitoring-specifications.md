@@ -20,7 +20,7 @@
 * **eth_write_bw** - Ethernet write bandwidth / node level
 * **lustre_read_bw** - Lustre read bandwidth / node level
 * **lustre_write_bw** - Lustre write bandwidth / node level
-* **lustre_read_req **- Lustre read requests  / node level
+* **lustre_read_req**- Lustre read requests  / node level
 * **lustre_write_req** - Lustre write requests / node level
 * **lustre_inodes** - Lustre inodes / node level
 * **lustre_accesses** - Lustre open close / node level
