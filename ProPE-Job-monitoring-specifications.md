@@ -102,7 +102,7 @@ The following InfluxDB measurements are currently used in Dresden's ProPE-databa
 
 * cpu
   * tags: hostname, cpu
-  * fields: used, iowait (iowait is not a ProPE metric)
+  * fields: used
 
 * infiniband
   * tags: hostname
@@ -125,7 +125,8 @@ The following InfluxDB measurements are currently used in Dresden's ProPE-databa
   * tags: hostname
   * fields: used
 
-
-
+* nvml
+  * tags: hostname, gpu
+  * fields: gpu_used, mem_used, power, temp
 
 
