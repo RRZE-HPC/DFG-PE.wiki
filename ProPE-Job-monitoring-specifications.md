@@ -98,7 +98,7 @@ As there are so many IO and Network related additional metrics it could make sen
   * tags: host
   * fields: lustre_read_bw, lustre_write_bw, lustre_read_requests, lustre_write_requests, lustre_create, lustre_open, lustre_close, lustre_seek, lustre_fsync
 
-The following InfluxDB measurements are currently used in Dresden's ProPE-database (one measurement per data source, except for LIKWID
+The following InfluxDB measurements are currently used in Dresden's ProPE-database (one measurement per data source)
 
 * cpu
   * tags: hostname, cpu
