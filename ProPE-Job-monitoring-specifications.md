@@ -43,18 +43,21 @@ Below lists specify the name of the metric, what it means, the smallest granular
 
 ## Basic metrics
 
-* **cpu_load** - accumulated load / node level / kernel fs
+* **cpu_used** - CPU core utilization (between 0 and 1) / cpu level / kernel fs
 * **cpi** - avg cpi of active cores (cores executing instructions) / cpu level / HPM
 * **mem_used** - memory capacity used / node level / kernel fs
 * **mem_bw** - memory bandwidth / socket level / HPM
 * **flops_any** - total flop rate with DP flops scaled up / cpu level / HPM
-* **clock** - avg core frequency / cpu level / HPM
-* **rapl_power** - core power consumption / socket level / HPM
+* **rapl_power** - CPU power consumption / socket level / HPM
 * **lustre_bw** - total lustre fs bandwidth / node level / kernel fs
 * **ib_bw** - total infiniband or omnipath bandwidth / node level / kernel fs
+* **gpu_used** - GPU utilization / GPU level / NVML (NIVDIA GPUs only)
+* **gpu_mem_used** - GPU memory capacity used / GPU level / NVML (NIVDIA GPUs only)
+* **gpu_power** - GPU power consumption / GPU level / NVML (NIVDIA GPUs only)
 
 ## Extended metrics
 
+* **clock** - avg core frequency / cpu level / HPM
 * **flops_sp** - SP flop rate / cpu level / HPM
 * **flops_dp** - DP flop rate / cpu level / HPM
 * **eth_read_bw** - Ethernet read bandwidth / node level / kernel fs
