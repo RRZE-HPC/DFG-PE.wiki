@@ -51,9 +51,9 @@ Below lists specify the name of the metric, what it means, the smallest granular
 * **rapl_power** - CPU power consumption / socket level / HPM
 * **lustre_bw** - total lustre fs bandwidth / node level / kernel fs
 * **ib_bw** - total infiniband or omnipath bandwidth / node level / kernel fs
-* **gpu_used** - GPU utilization / GPU level / NVML (NIVDIA GPUs only)
-* **gpu_mem_used** - GPU memory capacity used / GPU level / NVML (NIVDIA GPUs only)
-* **gpu_power** - GPU power consumption / GPU level / NVML (NIVDIA GPUs only)
+* **gpu_used** - GPU utilization / GPU level / NVML (NVIDIA GPUs only)
+* **gpu_mem_used** - GPU memory capacity used / GPU level / NVML (NVIDIA GPUs only)
+* **gpu_power** - GPU power consumption / GPU level / NVML (NVIDIA GPUs only)
 
 ## Extended metrics
 
