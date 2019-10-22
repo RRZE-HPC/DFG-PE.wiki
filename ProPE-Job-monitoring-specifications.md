@@ -44,7 +44,7 @@ Below lists specify the name of the metric, what it means, the smallest granular
 ## Basic metrics
 
 * **cpu_used** - CPU core utilization (between 0 and 1) / cpu level / kernel fs
-* **cpi** - avg cpi of active cores (cores executing instructions) / cpu level / HPM
+* **ipc** - avg ipc of active cores (cores executing instructions) / cpu level / HPM
 * **mem_used** - memory capacity used / node level / kernel fs
 * **mem_bw** - memory bandwidth / socket level / HPM
 * **flops_any** - total flop rate with DP flops scaled up / cpu level / HPM
